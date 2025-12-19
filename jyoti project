@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Perfect Cosmetics</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#fff0f5;
+    text-align:center;
+}
+
+h1{
+    color:#c71585;
+}
+
+details{
+    background:#ffe4e1;
+    margin:10px auto;
+    width:70%;
+    padding:10px;
+    border-radius:8px;
+}
+
+summary{
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.product{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#fff;
+    margin:10px 0;
+    padding:10px;
+    border-radius:6px;
+}
+
+.product-info{
+    text-align:left;
+}
+
+.product-info b{
+    font-size:16px;
+}
+
+.price{
+    font-weight:bold;
+    color:#c71585;
+    margin-top:5px;
+    display:block;
+}
+
+.product img{
+    width:100px;
+    height:auto;
+    border-radius:6px;
+    margin-left:15px;
+}
+
+button{
+    background:#c71585;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:5px;
+}
+
+button:hover{
+    background:#a0136f;
+}
+
+.cart{
+    margin-top:20px;
+    background:#ffb6c1;
+    padding:15px;
+    width:70%;
+    margin-left:auto;
+    margin-right:auto;
+    border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Perfect Cosmetics</h1>
+
+<!-- Lipsticks -->
+<details>
+<summary>Lipsticks</summary>
+
+<div class="product">
+<div class="product-info">
+<b>Lipstick 1</b>
+<span class="price">₹500</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://beautbysterling.com/cdn/shop/files/Glossy_Lipstick_G13_Love_For_Pink_1.png?v=1738071398&width=1500">
+</div>
+
+<div class="product">
+<div class="product-info">
+<b>Lipstick 2</b>
+<span class="price">₹600</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZCqJlSe9rGXI38kPO5htlortVRQqJLchglw&s">
+</div>
+
+<div class="product">
+<div class="product-info">
+<b>Lipstick 3</b>
+<span class="price">₹800</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://rubysorganics.in/cdn/shop/products/rani.png?v=1646043718">
+</div>
+
+</details>
+
+<!-- Foundation -->
+<details>
+<summary>Foundation</summary>
+
+<div class="product">
+<div class="product-info">
+<b>Foundation 1</b>
+<span class="price">₹600</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjCeP-wkq9Ua1v7B3cE47gWuRrxOsx3tf0ig&s">
+</div>
+
+<div class="product">
+<div class="product-info">
+<b>Foundation 2</b>
+<span class="price">₹700</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaKqP2vMKuaIko9tTIjYAtmKT--v6mPBSUcw&s">
+</div>
+
+<div class="product">
+<div class="product-info">
+<b>Foundation 3</b>
+<span class="price">₹900</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqwbUMIFSUHrKh-pamZ9t7K2TQK3dZuQbQ5A&s">
+</div>
+
+</details>
+
+<!-- Blush -->
+<details>
+<summary>Blush</summary>
+
+<div class="product">
+<div class="product-info">
+<b>Blush 1</b>
+<span class="price">₹300</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRiRbxmGI70o7fI3k3uauH9DcRjDsycbcold515-QTQvr9k3xFgbC_eQF8dNqdfRw6jGmSvLVKJ3oqxq0jWGOqi_ineTKWbwVcW0hulLEZBS10_3GZ9rbK9twI">
+</div>
+
+<div class="product">
+<div class="product-info">
+<b>Blush 2</b>
+<span class="price">₹500</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://img.thecdn.in/365412/swiss-beauty-dew-it-up-liquid-blush-04blush-pink-4-1743970562204_SKU-11624_0.jpg?width=1200&format=webp">
+</div>
+
+<div class="product">
+<div class="product-info">
+<b>Blush 3</b>
+<span class="price">₹700</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://swissbeauty.in/cdn/shop/files/SB-886_02_FOP.jpg?v=1748633265&width=528">
+</div>
+
+</details>
+
+<!-- Eyeliner -->
+<details>
+<summary>Eyeliner</summary>
+
+<div class="product">
+<div class="product-info">
+<b>Eyeliner 1</b>
+<span class="price">₹200</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://fashioncolour.in/cdn/shop/files/24HGlossyEyeliner_3.jpg?v=1728472463&width=1445">
+</div>
+
+<div class="product">
+<div class="product-info">
+<b>Eyeliner 2</b>
+<span class="price">₹400</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://cdn.thewirecutter.com/wp-content/media/2025/01/eyeliners-2048px-00153.jpg?auto=webp&quality=75&width=1024">
+</div>
+
+<div class="product">
+<div class="product-info">
+<b>Eyeliner 3</b>
+<span class="price">₹800</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://hilaryrhoda.in/cdn/shop/files/2_96.jpg?v=1759916270&width=1920">
+</div>
+
+</details>
+
+<!-- Mascara -->
+<details>
+<summary>Mascara</summary>
+
+<div class="product">
+<div class="product-info">
+<b>Mascara 1</b>
+<span class="price">₹200</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://us-i.makeupstore.com/k/kl/klp2me8tulpi.jpg">
+</div>
+
+<div class="product">
+<div class="product-info">
+<b>Mascara 2</b>
+<span class="price">₹300</span>
+<button>Add to Cart</button>
+</div>
+<img src="https://4.imimg.com/data4/KM/GW/ANDROID-15182684/product-500x500.jpeg">
+</div>
+
+</details>
+
+<!-- Cart -->
+<div class="cart">
+<h2>🛒 Cart</h2>
+
+</p><b>Total Amount:</b> —</p>
+</div>
+
+</body>
+</html>
